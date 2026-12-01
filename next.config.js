@@ -15,13 +15,16 @@ const nextConfig = {
         protocol: 'https',
         hostname: 'storage.googleapis.com',
       },
+      {
+        protocol: 'https',
+        hostname: 'images.plurk.com',
+      },
     ],
   },
   env: {
     API_SERVER2: 'http://localhost:3002',
   },
 }
-
 
 module.exports = nextConfig
 // module.exports = {
